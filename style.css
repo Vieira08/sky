@@ -1,0 +1,462 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  scroll-behavior: smooth;
+}
+
+/* Barra de cima */
+.barra-cima {
+  position: relative;
+  color: #bbb;
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 20px;
+  font-size: 14px;
+  background: linear-gradient(
+  to top,
+  #836f28  10%,
+  #857027 20%,
+  #000000 65%,
+  #000000 100%
+  );
+}
+
+/* Cor da letra */
+.Primeira{
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  color: #d8ae2f;
+  font-weight: bold;
+}
+
+/* barra de baixo */
+.barra-baixo{
+  position: static; 
+  top: 0;
+  width: 100%;
+  height: 40px;
+ background-color: #000000;
+
+ }
+
+/* barra de navegação-Navbar  */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  top: 35px;
+  position: absolute;
+  width: 95%;
+  z-index: 10;
+}
+
+/* Cor da letra SkyFit */
+header h1 {
+  transform: translateX(25px);
+  color: #f3c017;
+  font-weight: bold;
+}
+
+header nav a {
+  margin-left: 30px;
+  color: #cccccca2;
+  text-decoration: none;
+  transition:  color 0.6s ease-out;
+}
+
+header nav a:hover {
+  color: #d3aa26;
+}
+
+/* Hero */
+.hero {
+  height: 100vh;
+  background: url("img/background.png") no-repeat center center;
+  background-size: cover;
+  position: relative;
+}
+
+/* Escurecer imagem */
+.overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: rgba(8, 1, 1, 0);
+}
+
+
+
+/* Conteúdo central */
+.content {
+  position: relative;
+  z-index:2;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.content h2 {
+  color: white;
+  font-size: 60px;
+  font-weight: bold;
+}
+
+.content h2 span {
+  color: #eb9e23;
+}
+
+.content p {
+  color: #bbb;
+  margin: 20px 0;
+  font-size: 18px;
+}
+
+/* Botão */
+button {
+  padding: 15px 30px;
+  border: none;
+  background: #918f8ac4;
+  color: black;
+  font-weight: bold;
+  border-radius: 10px;
+  cursor: grab;
+  transition: 0.7s;
+  
+}
+
+button a{
+  text-decoration: none;
+  color: #000000;
+}
+
+button:hover {
+  background: #d99a2b;
+}
+
+/* seção */
+.servicos {
+  background: black;
+  padding: 120px 20px;
+  text-align: center;
+}
+
+/* título */
+.servicos h2 {
+  color: white;
+  font-size: 40px;
+  margin-bottom: 50px;
+}
+
+.servicos h2 span {
+  color: #f5b041;
+}
+
+/* cards */
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+/* card individual */
+.card {
+  background: #111;
+  padding: 30px;
+  width: 300px;
+  border-radius: 15px;
+  transition: 0.3s;
+}
+
+/* efeito do hoverr */
+.card:hover {
+  transform: translateY(-10px);
+}
+
+/* textos */
+.card h3 {
+  color: white;
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: #aaa;
+}
+
+/* nossos serviços-section */
+.nossos-serviços{
+ padding: 100px 20px;
+background-color: #000000;
+}
+
+.barra {
+  width: 100%;
+  height: 35px;
+  background-color: #121212;
+}
+
+.nossos-serviços h2{
+  text-align: center;
+  transform: translateY(50px);
+  font-size: 60px;
+  color: white;
+}
+
+.nossos-serviços h2 span{
+  color: #eb9e23;
+}
+
+.redes-sociais h4{
+  font-size: 20px;
+  color: white;
+}
+
+.redes-sociais p{
+  font-size: 18px;
+  font-weight: bold;
+  color: gray;
+}
+
+.trafego-pago h4{
+ font-size: 20px;
+  color: rgb(207, 192, 192);
+}
+
+.trafego-pago p{
+   font-size: 18px;
+  font-weight: bold;
+  color: gray;
+}
+
+.crescimento h4{
+ font-size: 20px;
+  color: white;
+}
+
+.crescimento p{
+  font-size: 18px;
+  font-weight: bold;
+  color: gray;
+}
+
+/* CONTAINER DOS CARDS */
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap; /* telas menores */
+  margin-top: 100px;
+}
+
+/* CARD */
+.card {
+  background: #111;
+  padding: 30px;
+  width: 280px;
+  border-radius: 15px;
+  transition: 0.3s;
+}
+
+/* efeito bonito */
+.card:hover {
+  transform: translateY(-10px);
+}
+
+/* TEXTO */
+.card h4 {
+  color: white;
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: gray;
+  font-size: 16px;
+}
+
+.planos {
+  background: #000;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+/* TÍTULO */
+.planos h2 {
+  color: #d4a017;
+  font-size: 50px;
+  margin-bottom: 50px;
+}
+
+/* CONTAINER */
+.cards-planos {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+/* CARD */
+.card-plano {
+  background: #111;
+  padding: 30px;
+  width: 300px;
+  border-radius: 15px;
+}
+
+/* TITULO DO CARD */
+.card-plano h3 {
+  color: white;
+  margin-bottom: 15px;
+}
+
+/* PREÇO */
+.preco {
+  color: gray;
+  margin-bottom: 20px;
+}
+
+.preco span {
+  color: #d4a017;
+  font-size: 32px;
+  font-weight: bold;
+}
+
+/* LISTA */
+.card-plano ul {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 20px;
+}
+
+.card-plano li {
+  color: #ccc;
+  margin-bottom: 10px;
+}
+
+/* BOTÃO */
+.card-plano button {
+  background: linear-gradient(to right, #d4a017, #f1c40f);
+  border: none;
+  padding: 12px 20px;
+  border-radius: 20px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* HOVER */
+.card-plano:hover {
+  transform: translateY(-10px);
+  transition: 0.3s;
+}
+
+.barra3{
+  width: 100%;
+  background-color: #d3aa26;
+  height: 35px;
+}
+
+/* ===== SEÇÃO FINAL ===== */
+.cta {
+  background: url("img/background.png") center/cover no-repeat; /* imagem de fundo */
+  padding: 100px 20px; /* espaço interno */
+  text-align: center; /* centraliza tudo */
+  position: relative;
+}
+
+/* escurecer imagem (overlay) */
+.cta::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.7); /* escuro transparente */
+  top: 0;
+  left: 0;
+}
+
+/* garantir que o conteúdo fique na frente */
+.cta h2,
+.cta p,
+.botao-cta {
+  position: relative;
+  z-index: 1;
+}
+
+/* título */
+.cta h2 {
+  font-size: 50px;
+  color: white;
+  margin-bottom: 20px;
+}
+
+/* parte dourada */
+.cta h2 span {
+  color: #d4a017;
+}
+
+/* texto */
+.cta p {
+  color: #bbb;
+  margin-bottom: 30px;
+}
+
+/* botão */
+.botao-cta {
+  display: inline-block;
+  background: #d4a017;
+  color: black;
+  padding: 15px 30px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* efeito ao passar o mouse */
+.botao-cta:hover {
+  background: #f1c40f;
+}
+
+/* ===== RODAPÉ ===== */
+.footer {
+  background: #111;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #aaa;
+  flex-wrap: wrap; /* responsivo */
+}
+
+/* nome */
+.footer h3 {
+  color: #d4a017;
+}
+
+.barra4{
+  width: 100%;
+  background-color: #292827;
+  height: 35px;
+}
+
+.oferta {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.oferta p {
+  color: #d4a017;
+  font-weight: bold;
+}
+
+#contador {
+  font-size: 30px;
+  color: white;
+  margin-top: 10px;
+}
+
